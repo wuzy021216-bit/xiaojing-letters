@@ -1,0 +1,4 @@
+-r requirements.txt
+mpy-cross==1.29.0.post2
+littlefs-python==0.19.2
+Pillow==12.3.0
